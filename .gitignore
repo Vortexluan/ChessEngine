@@ -1,0 +1,5 @@
+chessData.csv
+
+*.log
+
+__pycache__/ 
